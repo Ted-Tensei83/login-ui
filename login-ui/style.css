@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: url("bg.jpg") no-repeat center/cover;
+}
+
+/* HEADER */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.header .logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.header nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* MAIN CONTAINER */
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 75%;
+  height: 75%;
+  display: flex;
+  backdrop-filter: blur(20px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 55%;
+  padding: 80px;
+  color: white;
+}
+
+.left h1 {
+  font-size: 48px;
+}
+
+.left h3 {
+  margin-top: 10px;
+  font-size: 22px;
+}
+
+.left p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.socials {
+  margin-top: 25px;
+}
+
+.socials i {
+  font-size: 20px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 45%;
+  padding: 80px 60px;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+.right h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* INPUTS */
+.input-box {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.input-box input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid white;
+  padding: 10px 35px 10px 5px;
+  color: white;
+  outline: none;
+}
+
+.input-box i {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* OPTIONS */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.options a {
+  color: white;
+  text-decoration: none;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background: crimson;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* SIGNUP */
+.signup {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.signup a {
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
